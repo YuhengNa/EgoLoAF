@@ -13,10 +13,10 @@ No dependencies or build step are required.
 
 - `index.html`: paper information, authors, abstract, dataset, results, and citation.
 - `styles.css`: responsive presentation.
-- `script.js`: task comparison, image enlargement, navigation, and citation copying.
-- `assets/`: paper PDF, research figures, real experiment frames, and supplied logos.
+- `script.js`: task video selection, media dialogs, background playback, navigation, and citation copying.
+- `assets/`: paper PDF, research figures, supplied logos, posters, and H.264 videos.
 
-Code and dataset resource buttons intentionally display **Coming soon**. They are not placeholder links. The video section intentionally has no video source; replace `.video-placeholder` with the project video when ready.
+Code and dataset downloads intentionally display **Coming soon**. The opening screen uses the moving observation wall from the supplied project film, with crisp web text and original high-resolution identity assets. The page includes four real-robot task demonstrations and two figure walkthroughs; the cabinet task has separate Part 1 and Part 2 controls. Only the small muted hero loop autoplays. Other videos load on demand.
 
 ## Hosting
 
